@@ -8,7 +8,7 @@
       month: 1,
       day: 1, // Placeholder.
     ),
-    institution: [ISCTE -- Instituto Universitário de Lisboa],
+    institution: text(lang: "pt", region: "PT")[ISCTE -- Instituto Universitário de Lisboa],
     description: [
       - Relevant Coursework: Algorithms & Data Structures, Algorithm Design & Analysis, Object-Oriented Programming, Concurrent & Parallel Programming, Databases
     ],

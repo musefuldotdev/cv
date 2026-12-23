@@ -3,6 +3,6 @@
 #awards(
   (
     title: "3rd Place, FISTA23 CTF Competition (Capture The Flag)",
-    institution: [ISCTE -- Instituto Universitário de Lisboa],
+    institution: text(lang: "pt", region: "PT")[ISCTE -- Instituto Universitário de Lisboa],
   ),
 )

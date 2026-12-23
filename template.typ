@@ -1,6 +1,6 @@
 #let DATE_FORMAT = "[month repr:short] [year]"
 
-#let template(author, body) = {
+#let template(language: "en", region: none, author, body) = {
   set document(
     title: author,
     author: author,
@@ -15,6 +15,8 @@
     spacing: 6pt,
   )
   set text(
+    lang: language,
+    region: region,
     font: "Arial",
     size: 11pt,
   )
